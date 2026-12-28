@@ -1,7 +1,7 @@
 import { MOCK_CREDENTIALS, MOCK_USER_ACTIVITY, MOCK_USER_INFO } from "~/mocks/api";
 import type { ActivitySession, LoginResponse, UserInfoResponse } from "~/types/api";
 
-const API_URL = "http://localhost:8000";
+const API_URL = import.meta.env.VITE_API_URL ?? "http://localhost:8000";
 const USE_MOCK = false;
 
 export async function login(
