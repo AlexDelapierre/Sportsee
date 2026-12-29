@@ -24,9 +24,9 @@ export function DistanceChart() {
     <section
       onMouseEnter={() => setIsHovered(true)}
       onMouseLeave={() => setIsHovered(false)}
-      className="rounded-[20px] bg-white p-10 shadow-card hover:shadow-card-hover"
+      className="rounded-[20px] bg-white p-5 shadow-card hover:shadow-card-hover lg:p-10"
     >
-      <div className="flex items-center justify-between">
+      <div className="flex flex-wrap items-center justify-between gap-y-2 lg:flex-nowrap">
         <h3 className="text-[22px] font-medium whitespace-nowrap text-primary">
           {average}km en moyenne
         </h3>

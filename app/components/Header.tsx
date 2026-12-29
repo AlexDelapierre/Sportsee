@@ -14,10 +14,10 @@ export function Header() {
   }
 
   return (
-    <header className="flex items-center justify-between">
+    <header className="flex flex-col items-center gap-5 lg:flex-row lg:justify-between">
       <img src="/logo.svg" alt="SportSee" />
 
-      <nav className="flex items-center gap-10 rounded-[40px] bg-white/90 px-12 py-4 text-sm">
+      <nav className="flex items-center gap-3 rounded-[40px] bg-white/90 px-4 py-4 text-sm sm:gap-10 sm:px-12">
         <NavLink to="/dashboard" className={getLinkClass}>
           Dashboard
         </NavLink>
