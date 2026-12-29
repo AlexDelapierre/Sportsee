@@ -1,4 +1,4 @@
-import { Cell, Legend, Pie, PieChart } from "recharts";
+import { Cell, Legend, Pie, PieChart, ResponsiveContainer } from "recharts";
 
 interface WeeklyGoalChartProps {
   done: number;
@@ -14,7 +14,7 @@ export function WeeklyGoalChart({ done, goal }: WeeklyGoalChartProps) {
   ];
 
   return (
-    <div className="rounded-[20px] bg-white p-10 shadow-card">
+    <div className="rounded-[20px] bg-white p-5 shadow-card lg:p-10">
       <p className="text-[28px] font-semibold text-primary">
         x{done}{" "}
         <span className="text-base font-medium text-primary-light">
@@ -23,20 +23,22 @@ export function WeeklyGoalChart({ done, goal }: WeeklyGoalChartProps) {
       </p>
       <p className="mt-2 text-sm text-grey">Courses hebdomadaire réalisées</p>
 
-      <PieChart width={300} height={260} className="mx-auto">
-        <Pie
-          data={goalData}
-          dataKey="value"
-          innerRadius={50}
-          outerRadius={100}
-          startAngle={90}
-          endAngle={-270}
-        >
-          <Cell fill="#0b23f4" />
-          <Cell fill="#b6bdfc" />
-        </Pie>
-        <Legend iconType="circle" />
-      </PieChart>
+      <ResponsiveContainer width="100%" height={260}>
+        <PieChart>
+          <Pie
+            data={goalData}
+            dataKey="value"
+            innerRadius={50}
+            outerRadius={100}
+            startAngle={90}
+            endAngle={-270}
+          >
+            <Cell fill="#0b23f4" />
+            <Cell fill="#b6bdfc" />
+          </Pie>
+          <Legend iconType="circle" />
+        </PieChart>
+      </ResponsiveContainer>
     </div>
   );
 }

@@ -31,12 +31,12 @@ export default function Login() {
 
   return (
     <main className="flex min-h-screen">
-      <div className="w-[632px] shrink-0 px-[100px] pt-12">
+      <div className="mx-auto w-full max-w-[632px] shrink-0 px-5 pt-8 pb-10 lg:px-[100px] lg:pt-12 lg:pb-0">
         <img src="/logo.svg" alt="SportSee" />
 
         <form
           onSubmit={handleSubmit}
-          className="mt-[160px] rounded-[20px] bg-white p-10"
+          className="mt-10 rounded-[20px] bg-white p-6 lg:mt-[160px] lg:p-10"
         >
           <h1 className="text-[28px] leading-[34px] font-semibold text-primary">
             Transformez
@@ -83,7 +83,7 @@ export default function Login() {
         </form>
       </div>
 
-      <div className="relative flex-1">
+      <div className="relative hidden flex-1 lg:block">
         <img
           src="/login-background.jpg"
           alt=""

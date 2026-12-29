@@ -17,13 +17,13 @@ export default function Profile() {
   const restDays = countDays(user.createdAt, today) - activeDays;
 
   return (
-    <div className="flex gap-[57px]">
-      <div className="flex w-[508px] shrink-0 flex-col gap-4">
-        <section className="rounded-[10px] bg-white py-6 pr-[52px] pl-8 shadow-card">
+    <div className="flex flex-col gap-10 lg:flex-row lg:gap-[57px]">
+      <div className="flex flex-col gap-4 lg:w-[508px] lg:shrink-0">
+        <section className="rounded-[10px] bg-white p-5 shadow-card lg:py-6 lg:pr-[52px] lg:pl-8">
           <ProfileSummary />
         </section>
 
-        <section className="rounded-[10px] bg-white px-7 pt-10 pb-[60px] shadow-card">
+        <section className="rounded-[10px] bg-white px-5 py-8 shadow-card lg:px-7 lg:pt-10 lg:pb-[60px]">
           <h2 className="border-b border-light-grey pb-6 text-[22px] font-medium">
             Votre profil
           </h2>
@@ -39,7 +39,7 @@ export default function Profile() {
         <h2 className="text-[22px] font-medium">Vos statistiques</h2>
         <p className="text-sm text-grey">depuis le {user.memberSince}</p>
 
-        <div className="mt-[30px] grid grid-cols-2 gap-[19px]">
+        <div className="mt-[30px] grid grid-cols-2 gap-3 lg:gap-[19px]">
           <StatCard
             label="Temps total couru"
             value={`${user.totalHours}h`}

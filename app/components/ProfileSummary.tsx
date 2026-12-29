@@ -4,11 +4,11 @@ export function ProfileSummary() {
   const user = useUser();
 
   return (
-    <div className="flex items-center gap-[38px]">
+    <div className="flex items-center gap-5 lg:gap-[38px]">
       <img
         src={user.profilePicture}
         alt={`Photo de ${user.firstName}`}
-        className="h-[117px] w-[104px] rounded-[10px] object-cover"
+        className="h-[90px] w-[80px] shrink-0 rounded-[10px] object-cover lg:h-[117px] lg:w-[104px]"
       />
       <div>
         <h1 className="text-[22px] font-medium">

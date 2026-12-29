@@ -31,7 +31,7 @@ export function ThisWeek() {
         </p>
       )}
       {!isLoading && !error && (
-        <div className="mt-8 grid grid-cols-[445px_1fr] gap-6">
+        <div className="mt-8 grid grid-cols-1 gap-6 lg:grid-cols-[445px_1fr]">
           <WeeklyGoalChart done={done} goal={WEEKLY_GOAL} />
 
           <div className="flex flex-col gap-6">

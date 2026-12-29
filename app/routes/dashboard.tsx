@@ -8,13 +8,13 @@ export default function Dashboard() {
   const user = useUser();
 
   return (
-    <div className="mx-auto flex max-w-[1052px] flex-col gap-[120px]">
-      <section className="flex items-center justify-between rounded-[20px] bg-white px-[50px] py-[30px] shadow-card">
+    <div className="mx-auto flex max-w-[1052px] flex-col gap-14 lg:gap-[120px]">
+      <section className="flex flex-col gap-6 rounded-[20px] bg-white p-5 shadow-card lg:flex-row lg:items-center lg:justify-between lg:px-[50px] lg:py-[30px]">
         <ProfileSummary />
 
-        <div className="flex items-center gap-[18px]">
+        <div className="flex flex-col gap-[18px] lg:flex-row lg:items-center">
           <p className="text-sm text-grey">Distance totale parcourue</p>
-          <div className="flex h-[90px] w-[183px] items-center justify-center gap-[22px] rounded-[10px] bg-primary">
+          <div className="flex h-[90px] items-center justify-center gap-[22px] rounded-[10px] bg-primary lg:w-[183px]">
             <img src="/icon-achievement.svg" alt="" />
             <p className="text-[22px] font-medium text-white">
               {user.totalDistance} km
@@ -25,7 +25,7 @@ export default function Dashboard() {
 
       <section>
         <h2 className="text-[22px] font-medium">Vos dernières performances</h2>
-        <div className="mt-8 grid grid-cols-[445px_1fr] gap-6">
+        <div className="mt-8 grid grid-cols-1 gap-6 lg:grid-cols-[445px_1fr]">
           <DistanceChart />
           <HeartRateChart />
         </div>

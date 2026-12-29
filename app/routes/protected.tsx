@@ -34,10 +34,10 @@ export default function Protected({ loaderData }: Route.ComponentProps) {
   return (
     <UserContext value={loaderData}>
       <div className="flex min-h-screen flex-col">
-        <div className="flex-1 px-10 pt-[35px] pb-20">
+        <div className="flex-1 px-5 pt-6 pb-12 lg:px-10 lg:pt-[35px] lg:pb-20">
           <div className="mx-auto max-w-[1140px]">
             <Header />
-            <main className="mt-[108px]">
+            <main className="mt-10 lg:mt-[108px]">
               <Outlet />
             </main>
           </div>
